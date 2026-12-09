@@ -1,0 +1,30 @@
+{
+  "name": "pricecraft-x402",
+  "version": "1.0.0",
+  "description": "SSRF-safe SaaS Pricing Page Teardown (12 revenue checks), 3-Tier & 25-Country PPP Pricing Architect, Stripe/USDC Margin Simulator, $19 Monetization Kit ZIP, CLI/stdio MCP & $0.01 Base USDC x402 API.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "pricecraft": "./bin/cli.mjs",
+    "pricecraft-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "saas-pricing",
+    "pricing-page-audit",
+    "purchasing-power-parity",
+    "stripe-pricing",
+    "paywall-optimization",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

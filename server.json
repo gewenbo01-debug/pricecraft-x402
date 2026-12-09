@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/pricecraft-x402",
+  "description": "SaaS pricing page teardown (12 conversion & decoy checks), 3-tier + 25-country PPP architect, Stripe/USDC margin simulator & x402 MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/pricecraft-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://pricecraft.psyverse.fun",
+  "icons": [
+    {
+      "src": "https://pricecraft.psyverse.fun/icon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pricecraft.psyverse.fun/mcp"
+    }
+  ]
+}
