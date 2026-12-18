@@ -1,4 +1,6 @@
 # PriceCraft x402
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-pricecraft-x402-d0f7df1f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-pricecraft-x402-d0f7df1f)
+
 
 Zero-dependency SSRF-safe **SaaS Pricing Page Teardown** (12 conversion & decoy checks), **3-Tier & 25-Country PPP Pricing Architect**, **Stripe/Paddle/Gumroad/Base-USDC Margin Simulator**, **$19 Monetization Kit ZIP**, **local stdio / Streamable HTTP MCP**, and **$0.01 Base USDC x402 API**.
 
